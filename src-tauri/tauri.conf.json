@@ -1,0 +1,45 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "chAthena",
+  "version": "0.2.0",
+  "identifier": "com.chathena.desktop",
+  "build": {
+    "frontendDist": "https://app.chathena.com"
+  },
+  "app": {
+    "windows": [],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "category": "DeveloperTool",
+    "shortDescription": "chAthena",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "macOS": {
+      "minimumSystemVersion": "11.0"
+    },
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser"
+      }
+    },
+    "createUpdaterArtifacts": true
+  },
+  "plugins": {
+    "updater": {
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDk3N0EzRDFGNDkwRkJCMjAKUldRZ3V3OUpIejE2bDd1KzRaVnlzdjhxMU5jdTIrY2tBeHovcExKUnVoc3d1Y3B4blR1dkxvcDUK",
+      "endpoints": [
+        "https://github.com/Devside-Webapp/chathena-desktop/releases/latest/download/latest.json"
+      ]
+    }
+  }
+}
