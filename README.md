@@ -33,6 +33,7 @@ instance) and checks for updates only at `CHATHENA_DESKTOP_UPDATE_URL`.
 
 Bump `version` in `src-tauri/tauri.conf.json`, `src-tauri/Cargo.toml` and
 `package.json`, then push a `v<version>` tag. `.github/workflows/release.yml`
-builds both apps, signs and notarises the macOS one, and publishes the
-release with the updater's `latest.json`. A tag holding `-rc` is published as
+builds both apps, signs and notarises the macOS one, signs the Windows
+installers through Azure Artifact Signing, and publishes the release with the
+updater's `latest.json`. A tag holding `-rc` is published as
 a prerelease, which installed apps never take.
